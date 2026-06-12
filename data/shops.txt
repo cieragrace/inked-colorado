@@ -1,0 +1,84 @@
+# Real Colorado tattoo shops (researched). Format: Name | City | Area | Website | Instagram
+# "—" or blank = unknown. Locations are real; artists in the app are fictional sample data.
+Ritual Tattoo Gallery | Denver | South Broadway | ritualtattoogallery.com | @ritualtattoogallery
+The Hidden Hand Tattoo | Denver | Baker / South Broadway | thehiddenhandtattoo.com | @thehiddenhandtattoo
+Mantra Tattoo | Denver | Baker / South Broadway | mantratattoo.us | @mantratattoodenver
+Dedication Tattoo | Denver | South Broadway / Platt Park | dedicationtattoo.com | @dedicationtattoo
+Urban Element Tattoo | Denver | South Broadway | urbanelementtattoo.com | —
+Think Tank Tattoo | Denver | South Broadway | thinktanktattoo.com | @thinktanktattoo
+Certified Tattoo Studios | Denver | East Colfax | certifiedtattoo.com | @certifiedtattoostudios
+Top Mark Tattoo | Denver | Capitol Hill | topmarktattoos.com | @topmarktattoo
+Landmark Tattoo | Denver | Capitol Hill | landmarktattooing.com | @_yojimbo_
+Denver City Tattoo Club | Denver | RiNo | denvercitytat2club.square.site | @denvercitytat2club
+Old Larimer Street Tattoo | Denver | LoDo / RiNo | oldlarimer.com | —
+Mod Body Arts | Denver | LoHi / Highlands | modbodyarts.com | @bloomtats
+Tattoo Dumond | Denver | Golden Triangle | tattoodumond.com | @tattoodumond
+Dead Drift Tattoo | Denver | Santa Fe Arts District | deaddrifttattoo.com | @deaddrifttattoodenverco
+West Side Tattoo | Colorado Springs | Old Colorado City | westsidetattoo.net | @westsidetattoo719
+Self Made Tattoo | Colorado Springs | West Colorado Springs | selfmadetattoo.com | @selfmadetattoocolorado
+Hot Rod Tattoos and Body Piercing | Colorado Springs | South Academy | hotrodta2.com | @hotrodtattooco
+Living Art Tattoo | Colorado Springs | Southeast / S Academy | — | @living_art_tattoo_artists
+Certified Tattoo Studios | Colorado Springs | Downtown / N Weber St | certifiedtattoo.com | @certifiedtattoostudios
+Fallen Heroes Tattoo & Piercing | Colorado Springs | Old Colorado City | fallenheroestattoo.com | @fallenheroestattooco
+El Dorado Tattoo Parlour | Colorado Springs | Old Colorado City | eldoradotattoo.com | @el.dorado.tattoo.parlour
+Steadfast Tattoo Studio | Colorado Springs | Old Colorado City | steadfasttattoostudio.com | @steadfasttattoostudio
+Moth to a Flame Tattoo | Colorado Springs | Old Colorado City | mothtoaflametattoos.com | @mothtoaflametattoo
+Botoku Tattoo Studio | Colorado Springs | North Colorado Springs | botokutattoostudio.com | @botoku_tattoo_studio
+Empire Tattoo | Colorado Springs | East Platte Ave | — | —
+Hellraiser Tattoo & Piercings | Colorado Springs | North Academy | — | —
+Top Hat Tattoo | Manitou Springs | Downtown | — | —
+United Tattoo | Fountain | Fountain | united-tattoos.com | @unitedtattoosco
+Strange Magic Tattoo | Boulder | Downtown | strangemagictattoo.com | @strangemagictats
+Rising Tide Tattoo Emporium | Boulder | Downtown | tattooboulder.com | @risingtidetattoo
+Frisco Tattoo | Boulder | Pearl Street | friscotattooco.com | @jules.tattoos.co
+Tribal Rites Tattoo & Piercing | Boulder | The Hill | tribalrites.com | @tribalritesco
+Claw and Talon Tattoo | Boulder | Boulder | clawandtalontattoo.com | @vinnydragontattoo
+Auspicious Tattoo | Boulder | Boulder | auspicioustattoo.com | @auspicioustattoo
+Artemis Tattoo and Piercing | Boulder | Pearl Street | — | —
+Skinhouse Studio | Longmont | Hover | skinhousestudio.com | @skinhouse.tattoo
+Blackbird Ink | Longmont | Main Street | blackbirdinktattoo.com | @blackbird.ink.tattoo
+Blu Bandit Studio | Lafayette | Centaur Village | blubanditstudio.com | @blubandittattoos
+Smokey Banana Tattoo & Piercing | Broomfield | Hwy 287 | smokeybanana.com | @smokeybananatattoo
+Inksmith Tattoo and Piercing | Louisville | Louisville | — | @inksmith_tattoocolorado
+Terrarium Tattoo | Fort Collins | Old Town | terrariumtattoo.com | @terrariumtattoo
+Tribal Rites Tattoo & Piercing | Fort Collins | College Ave | tribalritestattoo.com | @tribalrites
+Covenant Tattoo and Piercing | Fort Collins | College Ave | tattoocovenant.com | @tattoocovenant
+Ice Cold Tattoos | Fort Collins | South College | icecoldtattoos.com | @icecoldtattoos
+Story of My Life Tattoo | Fort Collins | Old Town | — | —
+Tattoo Royale | Fort Collins | North College | — | —
+Satori Tattoo | Loveland | Downtown | satoritattoos.com | @satoritattooco
+Tribal Rites Tattoo & Piercing | Loveland | Hwy 34 / Eisenhower | tribalrites.com | @tribalrites
+Lakeview Tattoo | Windsor | Downtown | lakeviewtattoo.com | @lakeviewtattoo
+Blood and Iron Tattoo | Greeley | West Greeley | — | @bloodandirontattoo
+Madcap Ink Studios | Greeley | Greeley | — | @madcap.studios
+Redrum Tattoo Company | Estes Park | Elkhorn Ave | redrumtattoocompany.com | @redrumtattoocompany
+Space Coyote Tattoo | Estes Park | Elkhorn Ave | spacecoyotetattoo.com | @spacecoyote_tattoo
+Aurora Tattoo Company | Aurora | S Havana St | auroratattoocompany.com | @auroratattoocompany
+Inksylum Tattoo | Aurora | S Chambers Rd | — | —
+Fallen Owl Tattoo | Lakewood | Garrison St | fallenowltattoo.com | @fallenowltattoo
+Primitive Soul Tattoo | Lakewood | Lakewood | primitivesoultattoo.com | —
+Creature Arcade Tattoo | Lakewood | Lakewood | creaturearcade.com | —
+Low Creek Tattoo Co. | Arvada | Wadsworth / 88th | lowcreektattoo.com | @lowcreektattoo
+Sworn Oath Tattoo | Arvada | Arvada | swornoathtattoo.com | —
+Tribal Rites Tattoo & Piercing | Westminster | W 92nd | tribalrites.com | @tribalritesco
+Nova Tattoo & Art | Westminster | Lowell Blvd | novatattooart.com | @nova_tattoo_art
+Low Side Tattoo Company | Englewood | S Broadway | lowsidetattoo.com | @lowsidetattoo
+Wicked Heart Art Collective | Littleton | W Bowles Ave | wickedhearttattoo.com | @wickedhearttattoo
+Think Tank Tattoo South | Littleton | Downtown / W Main St | thinktanksouth.com | @thinktanksouth
+Sage & Serpent Tattoo Collective | Thornton | Washington St | sageandserpenttattoo.com | @sageandserpenttattoo
+Stay Local Tattoo & Body Piercing | Wheat Ridge | Wadsworth Blvd | staylocaltattoo.com | @staylocaltattoo
+Elysium Studios | Grand Junction | Downtown | elysium-studios.com | —
+First Street Tattoo Parlor | Grand Junction | North Grand Junction | firststreettattooparlor.com | —
+Totem Tattoo | Grand Junction | North Avenue | — | —
+Lucky Cat Tattoo | Montrose | East Main | luckycattattoocolorado.com | —
+Mountain Ink Tattoo | Glenwood Springs | Grand Ave | — | —
+White Lodge Tattoo | Glenwood Springs | Roaring Fork Valley | whitelodgetattoo.com | —
+Ink Nomadic | Steamboat Springs | Lincoln Ave | inknomadic.com | —
+Emerald Mountain Ink | Steamboat Springs | Downtown | emeraldmountainink.com | —
+Durango Tattoo Company | Durango | Sawyer Dr | durangotattoo.com | @durangotattoocompany
+Your Flesh Tattoo & Piercing | Durango | Downtown | yourfleshtattoo.com | —
+Tortured Souls Tattoo | Pueblo | North Elizabeth | torturedsoulstattoo.com | —
+Spellbound Electric Tattoo | Pueblo | Downtown | spellboundelectric.com | @spellbound_tattoos
+Royal Gorge Custom Tattoos & Piercings | Cañon City | Downtown | royalgorgecustomtattoosandpier.godaddysites.com | —
+The Shop Tattoo & Comics | Alamosa | Main St | — | —
+Eternal Canvas Tattoo & Piercing | Fort Morgan | Main St | — | @eternalcanvas_

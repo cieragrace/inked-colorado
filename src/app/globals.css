@@ -1,0 +1,66 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+body {
+  background-color: theme('colors.ink.bg');
+  color: theme('colors.ink.text');
+}
+
+@layer components {
+  /* Blackletter display face — wordmark + major headings ONLY. Never body. */
+  .display {
+    font-family: theme('fontFamily.display');
+    font-weight: 700;
+    letter-spacing: 0.005em;
+    /* Blackletter is dense; give it a touch more line height to breathe. */
+    line-height: 1.1;
+  }
+
+  /* Oxblood accent applied to the wordmark's second word. */
+  .text-accent {
+    color: theme('colors.ink.blood');
+  }
+
+  /*
+   * Gothic section divider: a hairline rule with a centered ornament
+   * (dagger/cross or fleuron). Use:
+   *   <div class="rule" role="separator">
+   *     <span aria-hidden="true">†</span>
+   *   </div>
+   */
+  .rule {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    color: theme('colors.ink.muted');
+  }
+  .rule::before,
+  .rule::after {
+    content: '';
+    flex: 1 1 auto;
+    height: 1px;
+    background-color: theme('colors.ink.line');
+  }
+  .rule > span {
+    flex: 0 0 auto;
+    font-size: 1rem;
+    line-height: 1;
+    color: theme('colors.ink.blood');
+  }
+}
+
+/* Oxblood / bone high-visibility keyboard focus on all interactive elements. */
+a:focus-visible,
+button:focus-visible,
+select:focus-visible,
+input:focus-visible,
+[tabindex]:focus-visible {
+  outline: 2px solid theme('colors.ink.blood');
+  outline-offset: 2px;
+  border-radius: 2px;
+}
